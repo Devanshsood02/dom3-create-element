@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+   background-color: black;
+}
+
+body{
+    overflow: hidden;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+
+
+    button{
+        padding: 20px 40px;
+        background-color: crimson;
+        font-size: 20px;
+        position: relative;
+        z-index: 9;
+        
+
+    }
+
+    button:active{
+        scale:0.95;
+        
+    }
+     div {
+    opacity: 0;
+    font-size: 30px;
+    font-weight: bold;
+    transition: opacity 0.5s ease-in, transform 0.5s ease;
+  }
+}
+
+/* Animation class — stays outside nesting */
+.pop {
+  animation: popAnimation 0.7s ease-out forwards;
+}
+
+/* Keyframes must stay outside any selector */
+@keyframes popAnimation {
+  0% {
+    opacity: 0;
+   
+  }
+  60% {
+    opacity: 1;
+  
+  }
+  100% {
+    opacity: 1;
+  
+  }
+}
